@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>자본노트</title>
+    <link>https://andrewjhshin-debug.github.io/economy-note/</link>
+    <atom:link href="https://andrewjhshin-debug.github.io/economy-note/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>자본시장·경제·실물 데이터를 숫자로 뜯어보는 칼럼 노트. 배당과 지배구조, 매크로의 시계, 사모펀드가 보는 산업, AI 시대의 희소성까지.</description>
+    <language>ko</language>
+    <lastBuildDate>Fri, 11 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <item>
+      <title>배당에 98%가 찬성했는데, 5명 중 4명은 반대했다</title>
+      <link>https://andrewjhshin-debug.github.io/economy-note/posts/nps-dividend-vote.html</link>
+      <guid isPermaLink="true">https://andrewjhshin-debug.github.io/economy-note/posts/nps-dividend-vote.html</guid>
+      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
+      <description>국민연금 98% 찬성, APG·CalPERS 19%, 알리안츠 22%, L&amp;G·BNP파리바 25%. 같은 안건에 왜 이렇게 다른 답이 나왔을까. 재무제표와 배당이 묶인 안건, 주총 1주 전 감사보고서 공시라는 구조를 뜯어봅니다.</description>
+      <category>배당</category>
+    </item>
+    <item>
+      <title>수출은 83% 늘고 지수는 4% 빠졌다 — 같은 날 두 숫자를 읽는 법</title>
+      <link>https://andrewjhshin-debug.github.io/economy-note/posts/exports-vs-kospi-sidecar.html</link>
+      <guid isPermaLink="true">https://andrewjhshin-debug.github.io/economy-note/posts/exports-vs-kospi-sidecar.html</guid>
+      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
+      <description>12월 11일 코스피 -3.95%, 매도 사이드카. 같은 날 수출은 +83.4%. 미국 CPI 3.7%와 나스닥 -3.03%, 환율 1,328원을 겹쳐놓고 두 숫자가 어긋난 이유를 따라갑니다.</description>
+      <category>코스피</category>
+    </item>
+    <item>
+      <title>응원봉 하나에 2,000억 — 콘서트장에서 사모펀드가 본 것</title>
+      <link>https://andrewjhshin-debug.github.io/economy-note/posts/kpop-lightstick-valuation.html</link>
+      <guid isPermaLink="true">https://andrewjhshin-debug.github.io/economy-note/posts/kpop-lightstick-valuation.html</guid>
+      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
+      <description>코팬글로벌의 매출은 2022년 631억에서 2025년 2,195억으로, 영업이익은 48억에서 152억으로 늘었습니다. 매출 3.5배에 마진은 7%대. 사모펀드가 670억, 1,300억을 넣은 이유와 이 사업의 약한 고리를 봅니다.</description>
+      <category>K-팝</category>
+    </item>
+    <item>
+      <title>직장 인증 붙은 소개팅앱, 200억은 비싼 값일까</title>
+      <link>https://andrewjhshin-debug.github.io/economy-note/posts/dating-app-valuation.html</link>
+      <guid isPermaLink="true">https://andrewjhshin-debug.github.io/economy-note/posts/dating-app-valuation.html</guid>
+      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
+      <description>골드스푼 운영사 트리플콤마의 지분 100% 희망가 200억. 2024년 매출 110.6억·영업이익 18억·순이익 17.6억, PER 약 11배. 성장률 둔화와 일본·결혼 시장 확장 사이에서 이 값을 계산합니다.</description>
+      <category>데이팅앱</category>
+    </item>
+    <item>
+      <title>AI가 답을 1초에 쏟는 시대, 비싼 건 ‘틀린 기록’이다</title>
+      <link>https://andrewjhshin-debug.github.io/economy-note/posts/verification-is-scarce.html</link>
+      <guid isPermaLink="true">https://andrewjhshin-debug.github.io/economy-note/posts/verification-is-scarce.html</guid>
+      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
+      <description>소재 후보를 뽑는 비용은 0에 수렴했지만, 팹에서 검증하는 비용은 그대로입니다. 논문에 안 실리는 실패 실험 데이터가 왜 산업의 자산이 되는지, 디스플레이 산화물 박막과 메모리 공정의 연결로 설명합니다.</description>
+      <category>AI</category>
+    </item>
+  </channel>
+</rss>
