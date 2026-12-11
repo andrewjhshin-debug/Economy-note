@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://andrewjhshin-debug.github.io/economy-note/sitemap.xml
+Sitemap: https://andrewjhshin-debug.github.io/Economy-note/sitemap.xml

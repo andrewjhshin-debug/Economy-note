@@ -15,7 +15,7 @@ SITE = {
     "en": "Capital Note",
     "tagline": "숫자와 시장 사이, 오늘의 자본시장 읽기",
     "desc": "자본시장·경제·실물 데이터를 숫자로 뜯어보는 칼럼 노트. 배당과 지배구조, 매크로의 시계, 사모펀드가 보는 산업, AI 시대의 희소성까지.",
-    "base": "https://andrewjhshin-debug.github.io/economy-note",
+    "base": "https://andrewjhshin-debug.github.io/Economy-note",
     "author": "신준혁",
     "email": "andrewjhshin@gmail.com",
 }
